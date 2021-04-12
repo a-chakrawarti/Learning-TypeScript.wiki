@@ -1,22 +1,22 @@
-# Introduction
+## Introduction
 
 - [What is TypeScript?](https://github.com/a-chakrawarti/Learning-TypeScript/wiki/What-is-TypeScript)
 - [Why TypeScript?]()
 
 
-# Types
+## Types
 
 
-# Functions
+## Functions
 
 
-# Interface
+## Interface
 
 
-# Classes
+## Classes
 
 
-# Access modifiers
+## Access modifiers
 
 
 
